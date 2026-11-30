@@ -1,0 +1,40 @@
+#print("Hello my name is Dara.")
+#print("I am 20 yearsn old.")
+#print("I am from Cambodia.")
+
+
+# name = 'SeangHeng'
+# age = 19
+# city = 'Cambodia'
+
+# print("Hello everyone! my name is ",name,". I am ",age,"years old.","I am from ",city)
+
+# a = 15
+# b = 4
+# print(a + b)
+# print(a - b)
+# print(a * b)
+# print(a / b)
+# print(a % b)
+
+
+# name = str(input("Enter your name:"))
+# print("your are my husband",name)
+
+# def add(a , b):
+#     return a + b
+    
+# print(add(10,20))
+
+# nums = [4, 1, 7, 3]
+# nums.sort() # ascending, in place
+# print(nums)
+# nums.reverse() # reverse in place
+# print(nums)
+# print(len(nums))
+
+
+
+
+
+
